@@ -6,14 +6,19 @@ I'm bringing a decade of experience in highly regulated environments (**Moderna,
 
 🎯 **Looking for my first cloud role starting March 2027** (cloud support, cloud operations, junior cloud engineer, cloud governance & compliance).
 
-## 🚀 Featured project
+## 🚀 Projects
 
-### [Infrastructure as Code on AWS with CloudFormation](https://github.com/HabyGael/aws-cloudformation-iac)
-Three hands-on projects: evolving a stack through updates, diagnosing a failed deployment from the CLI, and writing on my own a VPC with a private server. Every template is validated with `cfn-lint`, and every README explains my choices, what went wrong and how I fixed it.
+All projects are documented in English and French, with architecture diagrams, screenshots, the problems I ran into and how I solved them.
 
-`CloudFormation` `VPC` `EC2` `S3` `AWS CLI` `JMESPath`
+| Project | What it shows | Key services |
+|---|---|---|
+| [**Infrastructure as Code with CloudFormation**](https://github.com/HabyGael/aws-cloudformation-iac) | Evolving a stack through updates, diagnosing a failed deployment from the CLI, writing on my own a VPC with a private server | CloudFormation, cfn-lint, AWS CLI |
+| [**High availability**](https://github.com/HabyGael/aws-high-availability) | Auto Scaling behind a load balancer, target tracking on CPU, DNS failover between two Availability Zones | ELB, EC2 Auto Scaling, Route 53, CloudWatch |
+| [**VPC networking**](https://github.com/HabyGael/aws-vpc-networking) | Public and private subnets, NAT gateway, bastion host, troubleshooting a missing route and a blocking network ACL | VPC, NAT gateway, network ACLs |
+| [**Cost optimization**](https://github.com/HabyGael/aws-cost-optimization) | Right-sizing a web server: −13 % monthly cost, proven with the AWS Pricing Calculator | EC2, RDS, Pricing Calculator |
+| [**Tagging governance**](https://github.com/HabyGael/aws-tagging-governance) | Bash scripts that enforce a tagging rule and stop or start instances by tag; an incident caused by a service control policy | Bash, AWS CLI, tags, SCP |
 
-*More projects coming soon: tagging governance, cost optimization, VPC networking, high availability and cloud security.*
+*Coming soon: cloud security and monitoring (IAM, KMS, CloudTrail).*
 
 ## 🛠️ Skills
 
@@ -49,7 +54,12 @@ J'apporte au cloud dix ans d'expérience dans des environnements hautement régl
 
 🎯 **Je cherche mon premier emploi en infonuagique à partir de mars 2027** (support cloud, opérations cloud, ingénieure cloud junior, gouvernance et conformité cloud).
 
-**Projet en vedette :** [Infrastructure as Code sur AWS avec CloudFormation](https://github.com/HabyGael/aws-cloudformation-iac/blob/main/README.fr.md), trois projets pratiques documentés en anglais et en français.
+**Projets** (documentés en anglais et en français) :
+- [Infrastructure as Code avec CloudFormation](https://github.com/HabyGael/aws-cloudformation-iac/blob/main/README.fr.md)
+- [Haute disponibilité](https://github.com/HabyGael/aws-high-availability/blob/main/README.fr.md) : Auto Scaling, équilibreur de charge, basculement Route 53
+- [Réseau VPC](https://github.com/HabyGael/aws-vpc-networking/blob/main/README.fr.md) : sous-réseaux, passerelle NAT, bastion, dépannage
+- [Optimisation des coûts](https://github.com/HabyGael/aws-cost-optimization/blob/main/README.fr.md) : −13 % sur la facture mensuelle
+- [Gouvernance par les balises](https://github.com/HabyGael/aws-tagging-governance/blob/main/README.fr.md) : scripts Bash et AWS CLI
 
 **Formation :** AEC Spécialiste en solutions infonuagiques (1 140 h), Collège de Bois-de-Boulogne, en partenariat avec AWS re/Start · AWS Certified Cloud Practitioner (en cours) · Maîtrise en gestion de projet et management de la qualité, IAE Paris-Est.
 
