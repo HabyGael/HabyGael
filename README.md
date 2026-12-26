@@ -12,6 +12,8 @@ All projects are documented in English and French, with architecture diagrams, s
 
 | Project | What it shows | Key services |
 |---|---|---|
+| [**Blue-green deployment with canary**](https://github.com/HabyGael/terraform-blue-green-canary) | Final project: zero-downtime releases with a weighted canary, rollback in under a minute, monitoring with alerting, incident runbook and drills | Terraform, Docker, Traefik, Prometheus, Alertmanager |
+| [**Librairie du Quartier – AWS solution design**](https://github.com/HabyGael/librairie-du-quartier) | Final project: from business requirements to a 37-resource CloudFormation template, with traceability, a cost estimate within budget and documented trade-offs | CloudFormation, VPC, ALB, Auto Scaling, RDS Multi-AZ, CloudFront |
 | [**Infrastructure as Code with CloudFormation**](https://github.com/HabyGael/aws-cloudformation-iac) | Evolving a stack through updates, diagnosing a failed deployment from the CLI, writing on my own a VPC with a private server | CloudFormation, cfn-lint, AWS CLI |
 | [**High availability**](https://github.com/HabyGael/aws-high-availability) | Auto Scaling behind a load balancer, target tracking on CPU, DNS failover between two Availability Zones | ELB, EC2 Auto Scaling, Route 53, CloudWatch |
 | [**VPC networking**](https://github.com/HabyGael/aws-vpc-networking) | Public and private subnets, NAT gateway, bastion host, troubleshooting a missing route and a blocking network ACL | VPC, NAT gateway, network ACLs |
@@ -25,8 +27,8 @@ All projects are documented in English and French, with architecture diagrams, s
 | Area | Skills |
 |---|---|
 | **AWS** | EC2, S3, IAM, VPC, RDS, Lambda, CloudFormation, CloudWatch, CloudTrail, Route 53, Auto Scaling, Elastic Load Balancing |
-| **Cloud practices** | Infrastructure as Code, security, governance & compliance, monitoring, cost optimization |
-| **Scripting & tools** | Bash, Python, AWS CLI, Git, Linux, VS Code · learning Terraform and Docker |
+| **Cloud practices** | Infrastructure as Code, blue-green and canary deployments, security, governance & compliance, monitoring and alerting, cost optimization, solution design |
+| **Scripting & tools** | Terraform, Docker, Bash, Python, AWS CLI, Git, Linux, Prometheus, Traefik |
 | **Quality & compliance** | Computer system validation (CSV), data integrity, GMP, risk analysis, CAPA, change control, internal audit |
 | **Project management** | Cross-functional coordination, KPIs, technical writing, training |
 
@@ -55,6 +57,8 @@ J'apporte au cloud dix ans d'expérience dans des environnements hautement régl
 🎯 **Je cherche mon premier emploi en infonuagique à partir de mars 2027** (support cloud, opérations cloud, ingénieure cloud junior, gouvernance et conformité cloud).
 
 **Projets** (documentés en anglais et en français) :
+- [Déploiement blue-green avec canari](https://github.com/HabyGael/terraform-blue-green-canary/blob/main/README.fr.md) : projet final, Terraform + Docker, retour en arrière en moins d'une minute, surveillance et runbook
+- [Librairie du Quartier](https://github.com/HabyGael/librairie-du-quartier/blob/main/README.fr.md) : projet final, des besoins d'affaires à un template CloudFormation de 37 ressources
 - [Infrastructure as Code avec CloudFormation](https://github.com/HabyGael/aws-cloudformation-iac/blob/main/README.fr.md)
 - [Haute disponibilité](https://github.com/HabyGael/aws-high-availability/blob/main/README.fr.md) : Auto Scaling, équilibreur de charge, basculement Route 53
 - [Réseau VPC](https://github.com/HabyGael/aws-vpc-networking/blob/main/README.fr.md) : sous-réseaux, passerelle NAT, bastion, dépannage
